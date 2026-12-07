@@ -1,0 +1,54 @@
+.quote-discount-control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 92px;
+  gap: 6px;
+}
+
+.quote-discount-control input:not([type="file"]):not([type="color"]) {
+  width: 100%;
+}
+
+.quote-discount-control select {
+  width: 100%;
+  min-width: 0;
+  height: 39px;
+  border: 1px solid #dfe6e1;
+  border-radius: 6px;
+  outline: 0;
+  padding: 0 7px;
+  color: #53635a;
+  background: white;
+  font-size: 11px;
+}
+
+.quote-discount-control select:focus {
+  border-color: #6a9c7d;
+  box-shadow: 0 0 0 3px rgba(38, 113, 83, .09);
+}
+
+.quote-scope {
+  margin: -4px 0 19px;
+  border-left: 2px solid #dce8dd;
+  padding: 1px 0 1px 11px;
+}
+
+.quote-scope > span {
+  color: #89958d;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .65px;
+}
+
+.quote-scope p {
+  margin: 5px 0 0;
+  color: #68756c;
+  font-size: 9px;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+
+@media print {
+  .quote-scope {
+    break-inside: avoid;
+  }
+}

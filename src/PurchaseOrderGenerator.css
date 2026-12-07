@@ -1,0 +1,258 @@
+.po-item-list {
+  display: grid;
+  gap: 10px;
+}
+
+.po-item-card {
+  border: 1px solid #e1e8e2;
+  border-radius: 7px;
+  padding: 11px;
+  background: #fcfdfc;
+}
+
+.po-item-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: -4px 0 7px;
+}
+
+.po-item-index {
+  color: #8a968e;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+.po-item-card > .invoice-field input {
+  height: 36px !important;
+}
+
+.po-item-details {
+  display: grid;
+  grid-template-columns: minmax(65px, 1.2fr) minmax(45px, .75fr) minmax(48px, .8fr) minmax(68px, 1fr);
+  gap: 7px;
+  margin-top: 9px;
+}
+
+.po-item-details .invoice-field {
+  gap: 5px;
+  font-size: 9px;
+}
+
+.po-item-details .invoice-field small {
+  margin-left: 1px;
+  font-size: 8px;
+}
+
+.po-item-details .invoice-field input {
+  height: 34px !important;
+  padding: 0 6px !important;
+  font-size: 10px !important;
+}
+
+.po-item-amount {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  margin-top: 9px;
+  color: #748078;
+  font-size: 9px;
+}
+
+.po-item-amount strong {
+  color: #405347;
+  font-size: 10px;
+}
+
+.po-discount-control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 92px;
+  gap: 6px;
+}
+
+.po-discount-control input:not([type="file"]):not([type="color"]) {
+  width: 100%;
+}
+
+.po-discount-control select {
+  width: 100%;
+  min-width: 0;
+  height: 39px;
+  border: 1px solid #dfe6e1;
+  border-radius: 6px;
+  outline: 0;
+  padding: 0 7px;
+  color: #53635a;
+  background: white;
+  font-size: 11px;
+}
+
+.po-discount-control select:focus {
+  border-color: #6a9c7d;
+  box-shadow: 0 0 0 3px rgba(38, 113, 83, .09);
+}
+
+.po-paper .paper-title h2 {
+  line-height: 1.03;
+}
+
+.po-paper-meta {
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.po-paper-meta div {
+  min-width: 0;
+}
+
+.po-paper-meta span {
+  font-size: 7px;
+  letter-spacing: .4px;
+}
+
+.po-parties {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  margin: 24px 0 8px;
+}
+
+.po-parties .paper-bill-to {
+  margin: 0 0 13px;
+  overflow-wrap: anywhere;
+}
+
+.po-shipping-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 17px;
+  margin: 0 0 16px;
+  color: #66746b;
+  font-size: 8px;
+}
+
+.po-shipping-meta strong {
+  margin-right: 4px;
+  color: #89958d;
+  font-size: 7px;
+  letter-spacing: .4px;
+}
+
+.po-paper-items th,
+.po-paper-items td {
+  padding-right: 3px;
+  padding-left: 3px;
+  overflow-wrap: anywhere;
+}
+
+.po-paper-items th {
+  font-size: 6px;
+  letter-spacing: .2px;
+}
+
+.po-paper-items td {
+  font-size: 8px;
+}
+
+.po-paper-items th:first-child,
+.po-paper-items td:first-child {
+  width: 13%;
+  padding-left: 0;
+}
+
+.po-paper-items th:nth-child(2),
+.po-paper-items td:nth-child(2) {
+  width: 33%;
+  text-align: left;
+}
+
+.po-paper-items th:nth-child(3),
+.po-paper-items td:nth-child(3) {
+  width: 13%;
+  text-align: center;
+}
+
+.po-paper-items th:nth-child(4),
+.po-paper-items td:nth-child(4) {
+  width: 20%;
+  text-align: right;
+}
+
+.po-paper-items th:nth-child(5),
+.po-paper-items td:nth-child(5) {
+  width: 21%;
+  padding-right: 0;
+  text-align: right;
+}
+
+.po-approval {
+  display: flex;
+  justify-content: flex-end;
+  gap: 35px;
+  margin-top: 32px;
+}
+
+.po-approval div {
+  min-width: 95px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-top: 1px solid #dfe6e1;
+  padding-top: 7px;
+}
+
+.po-approval span {
+  color: #89958d;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .45px;
+}
+
+.po-approval strong {
+  color: #47574d;
+  font-size: 9px;
+}
+
+.purchase-order-page .paper-thanks {
+  margin-top: 27px;
+}
+
+@media (max-width: 480px) {
+  .po-item-card {
+    padding: 9px;
+  }
+
+  .po-item-details {
+    gap: 5px;
+  }
+
+  .po-paper-meta {
+    gap: 7px;
+  }
+
+  .po-paper-meta strong {
+    font-size: 8px;
+  }
+
+  .po-parties {
+    gap: 10px;
+  }
+
+  .po-approval {
+    gap: 20px;
+  }
+}
+
+@media print {
+  .po-item-card {
+    break-inside: avoid;
+  }
+
+  .po-parties,
+  .po-paper-meta,
+  .po-approval {
+    break-inside: avoid;
+  }
+}
